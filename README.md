@@ -6,7 +6,7 @@ Describe a presentation and get designed slides that you can edit in every detai
 
 ## What it does
 
-- **Creates a full deck from a request.** Pick the length, tone, language and theme, or add a text file as source material. Slides appear while they are being written, with speaker notes and a list of facts to confirm.
+- **Creates a full deck from a request.** Pick the length, tone, language and theme, or add a PDF or text file as source material (PDFs are read by Claude, handwriting and tables included). Slides appear while they are being written, with speaker notes and a list of facts to confirm.
 - **Edits everything.** Drag, resize, rotate, snap, group, lock and align. Text, pictures, shapes, icons, charts and tables. Undo covers every change.
 - **Assistant.** Ask for small or large changes in plain words, for one item, one slide or the whole deck.
 - **Ten themes**, plus your own colours and fonts. Changing the theme restyles the whole deck.
